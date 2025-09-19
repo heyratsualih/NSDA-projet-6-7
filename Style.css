@@ -1,0 +1,29 @@
+.h2{
+  color: Black
+}
+.btn button{
+  color: white;
+  font-family: "Times New Roman",Times, serif;
+  padding: 5px;
+  background-color: brown;
+  border-radius: 10px;
+}
+#task{
+  background: lightyellow;
+  color: red;
+  padding: 10px;
+  margin: 10px;
+}
+.flex-container{
+  display: flex;
+  justify-content: space-around;
+  background: lightblue;
+  padding: 15px;
+}
+/*Media Queries*/
+@Media (max-width :600px){
+  body{background: silver;)}
+  .flex-container{flex-direction: column;}
+}
+  
+  
